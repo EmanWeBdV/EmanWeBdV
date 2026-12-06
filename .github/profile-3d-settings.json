@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-equa.svg",
+  "backgroundColor": "#0F1533",
+  "foregroundColor": "#F2F4FF",
+  "strongColor": "#F2F4FF",
+  "weakColor": "#8D95C2",
+  "radarColor": "#5B8CFF",
+  "growingAnimation": true,
+  "contribColors": ["#1C2656", "#27407F", "#3A63C9", "#5B8CFF", "#A9C1FF"]
+}
